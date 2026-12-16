@@ -1,0 +1,17 @@
+{
+ "name": "plan_mpnet",
+ "group": "PLAN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, beats the straight segment",
+ "metric": "rollout success",
+ "value": 0.385,
+ "chance": 0.355,
+ "first10_loss": 0.50553,
+ "last10_loss": 0.06174,
+ "gpu_h": 0.006,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 15:14",
+ "notes": "1500 train / 200 test maps; greedy rollout, no replanning; steps 6000"
+}
